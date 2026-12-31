@@ -33,3 +33,7 @@ Microsoft Power BI | Microsoft Excel | Python | SQL
 
 ## My Objective
 To develop practical data solutions and transform business data into meaningful insights that support better decision-making.
+
+## Confidentiality Notice
+
+Due to organisational confidentiality requirements, I am unable to publicly share internal datasets, dashboards or reports from my professional experience. However, I am happy to discuss my work, technical approaches and contributions during an interview.
